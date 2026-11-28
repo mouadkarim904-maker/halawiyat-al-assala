@@ -1,0 +1,8 @@
+# Halawiyat Al Assala
+> Moroccan traditional and modern sweets brand. Website content is available in Arabic, French, and English.
+
+- Main page: https://example.com/
+- Products: chocolate sweets, decorated sweets, almond sweets (sample categories; update to actual catalog)
+- Contact: WhatsApp order link on the website
+
+Replace example.com with the real website domain before publication.
